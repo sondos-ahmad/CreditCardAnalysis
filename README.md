@@ -45,6 +45,9 @@ It aims to identify patterns that distinguish customers likely to **default** on
    - ~22% of clients defaulted.
    - Strong correlation between `PAY_0` (most recent payment delay) and default.
    - High credit limits correlate slightly with lower default risk.
+   - Most customers have credit limits **below 300,000**.
+   - The median credit limit is **around 150,000–200,000**.
+   - There are **many high-value outliers**, with a few customers having limits up to **1,000,000**.
 
 ---
 
